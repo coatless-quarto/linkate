@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/linkate/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "linkate-logo.svg"
-    logo-alt: "A hexagon logo for the linkate extension."
+    logo:
+      light:
+        path: "linkate-animated-logo.svg"
+        alt: "A hexagon logo for the linkate extension."
+      dark:
+        path: "linkate-animated-logo-dark.svg"
+        alt: "A hexagon logo for the linkate extension."
     style: "floating"
     search: true
     tools:

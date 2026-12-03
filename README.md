@@ -1,4 +1,4 @@
-# Link Collection Extension For Quarto <img src="docs/linkate-logo.svg" align ="right" alt="Hexagon logo for the linkate extension" width ="150"/>
+# Link Collection Extension For Quarto <picture><source media="(prefers-color-scheme: dark)" srcset="docs/linkate-animated-logo-dark.svg"><img src="docs/linkate-animated-logo.svg" align ="right" alt="Hexagon logo for the linkate extension" width ="150"/></picture>
 
 The `linkate` filter extension automatically collects all URLs in your
 Quarto document and places a copy of them at the end under a "Links" section.

@@ -1,132 +1,52 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 2521 2911">
-  <!-- Generator: Adobe Illustrator 29.6.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 9)  -->
-  <defs>
-    <style>
-      .st0 {
-        fill: #fff;
-        font-family: Arial-BoldMT, Arial;
-        font-size: 280px;
-        font-weight: 700;
-        letter-spacing: .03em;
-      }
-
-      .st0, .st1, .st2 {
-        isolation: isolate;
-      }
-
-      .st3 {
-        fill: url(#linear-gradient7);
-        stroke: #f18f01;
-        stroke-width: 8px;
-      }
-
-      .st4 {
-        stroke: url(#linear-gradient3);
-      }
-
-      .st4, .st5 {
-        stroke-width: 30px;
-      }
-
-      .st4, .st5, .st1, .st2, .st6, .st7, .st8, .st9 {
-        fill: none;
-      }
-
-      .st5 {
-        stroke: url(#linear-gradient4);
-      }
-
-      .st10 {
-        fill: url(#linear-gradient);
-        stroke: #1b365d;
-        stroke-width: 20px;
-      }
-
-      .st1 {
-        stroke: url(#linear-gradient8);
-      }
-
-      .st1, .st2 {
-        opacity: .6;
-        stroke-width: 12px;
-      }
-
-      .st2 {
-        stroke: url(#linear-gradient9);
-      }
-
-      .st6 {
-        stroke: url(#linear-gradient5);
-      }
-
-      .st6, .st7, .st8, .st9 {
-        stroke-miterlimit: 4;
-        stroke-width: 30px;
-      }
-
-      .st7 {
-        stroke: url(#linear-gradient6);
-      }
-
-      .st8 {
-        stroke: url(#linear-gradient2);
-      }
-
-      .st9 {
-        stroke: url(#linear-gradient1);
-      }
-    </style>
-    <linearGradient id="linear-gradient" x1="962.26" y1="1876.4" x2="963.57" y2="1875.09" gradientTransform="translate(-1616457 4128091.63) scale(1680 -2200)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2e86ab"/>
-      <stop offset="1" stop-color="#1b5f7a"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient1" x1="957.21" y1="1873.51" x2="958.23" y2="1872.5" gradientTransform="translate(-299168.23 -228530.07) rotate(90) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient2" x1="957.72" y1="1873.51" x2="958.74" y2="1872.5" gradientTransform="translate(-298931.62 -228415.95) rotate(90) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient3" x1="958.89" y1="1881.06" x2="959.91" y2="1880.05" gradientTransform="translate(-229017 301896.37) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient4" x1="959.91" y1="1869.74" x2="960.93" y2="1868.73" gradientTransform="translate(-297839.37 -229256) rotate(90) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient5" x1="962.46" y1="1882.22" x2="963.47" y2="1881.2" gradientTransform="translate(-229384.4 302633.28) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient6" x1="962.97" y1="1882.22" x2="963.98" y2="1881.2" gradientTransform="translate(-229270.27 302396.67) scale(240 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient7" x1="956.56" y1="1879.9" x2="958.13" y2="1878.32" gradientTransform="translate(-151937 302296.37) scale(160 -160)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient8" x1="961.43" y1="1888.74" x2="962.45" y2="1887.72" gradientTransform="translate(-556977 95978.49) scale(580 -50)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-    <linearGradient id="linear-gradient9" x1="962.06" y1="1888.65" x2="963.08" y2="1887.63" gradientTransform="translate(-556237 95978.49) scale(580 -50)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a23b72"/>
-      <stop offset="1" stop-color="#f18f01"/>
-    </linearGradient>
-  </defs>
-  <polygon class="st10" points="1238.26 12.79 2339.89 668.52 2339.89 2242.27 1238.26 2898 136.64 2242.27 136.64 668.52 1238.26 12.79"/>
-  <ellipse class="st9" cx="512.66" cy="1323.15" rx="126.19" ry="189.29" transform="translate(-785.46 750.05) rotate(-45)"/>
-  <ellipse class="st8" cx="749.27" cy="1559.76" rx="126.19" ry="189.29" transform="translate(-883.46 986.66) rotate(-45)"/>
-  <ellipse class="st4" cx="1238.26" cy="1007.67" rx="189.29" ry="126.19"/>
-  <ellipse class="st5" cx="1238.26" cy="1244.28" rx="126.19" ry="189.29"/>
-  <ellipse class="st6" cx="1727.25" cy="1559.76" rx="189.29" ry="126.19" transform="translate(-597.02 1678.2) rotate(-45)"/>
-  <ellipse class="st7" cx="1963.86" cy="1323.15" rx="189.29" ry="126.19" transform="translate(-360.41 1776.2) rotate(-45)"/>
-  <circle class="st3" cx="1238.26" cy="1638.63" r="126.19"/>
-  <path class="st1" d="M197.18,1638.63c347.03-105.16,651.99-105.16,914.89,0"/>
-  <path class="st2" d="M1364.45,1638.63c262.9-105.16,567.86-105.16,914.89,0"/>
-  <text class="st0" transform="translate(774.69 2282.27)"><tspan x="0" y="0">linkate</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.6152 600" width="519.6152" height="600" role="img" aria-labelledby="ttl desc">
+<title id="ttl">linkate</title>
+<desc id="desc">Six chain links, orange and magenta in turn, close into one loop around a gold bead on a teal hexagon. The word linkate sits below.</desc>
+<style>
+.ring{fill:#1B365D} .ring-s{stroke:#1B365D}
+.field{fill:#1F6A88} .field-s{stroke:#1F6A88}
+.rose{fill:#D9488C} .rose-s{stroke:#D9488C}
+.amber{fill:#F5961C} .amber-s{stroke:#F5961C}
+.bead{fill:#FFC23D} .bead-s{stroke:#FFC23D}
+.glint{fill:#FFF4D6} .glint-s{stroke:#FFF4D6}
+.type{fill:#F7EEDF} .type-s{stroke:#F7EEDF}
+.nofill{fill:none} .round{stroke-linecap:round;stroke-linejoin:round}
+</style>
+<clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
+<g clip-path="url(#hexclip)">
+<path class="field" d="M259.81 10.39 L510.62 155.2 L510.62 444.8 L259.81 589.61 L9 444.8 L9 155.2 Z"/>
+<path class="ring" fill-rule="evenodd" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
+<path class="nofill amber-s" stroke-width="13" d="M323.81 166 C323.81 171.79 320.85 177.48 315.23 182.5 C309.62 187.52 301.54 191.68 291.81 194.58 C282.08 197.48 271.04 199 259.81 199 C248.57 199 237.54 197.48 227.81 194.58 C218.08 191.68 210 187.52 204.38 182.5 C198.76 177.48 195.81 171.79 195.81 166 C195.81 160.21 198.76 154.52 204.38 149.5 C210 144.48 218.08 140.32 227.81 137.42 C237.54 134.52 248.57 133 259.81 133 C271.04 133 282.08 134.52 291.81 137.42 C301.54 140.32 309.62 144.48 315.23 149.5 C320.85 154.52 323.81 160.21 323.81 166 Z"/>
+<path class="nofill rose-s" stroke-width="13" d="M373.21 268.43 C368.2 271.32 361.79 271.61 354.64 269.25 C347.48 266.89 339.84 261.98 332.46 255 C325.09 248.02 318.25 239.23 312.64 229.5 C307.02 219.77 302.82 209.45 300.46 199.58 C298.11 189.7 297.68 180.62 299.21 173.25 C300.75 165.88 304.2 160.47 309.21 157.57 C314.23 154.68 320.64 154.39 327.79 156.75 C334.94 159.11 342.59 164.02 349.96 171 C357.34 177.98 364.18 186.77 369.79 196.5 C375.41 206.23 379.61 216.55 381.96 226.42 C384.32 236.3 384.75 245.38 383.22 252.75 C381.68 260.12 378.23 265.53 373.21 268.43 Z"/>
+<path class="nofill amber-s" stroke-width="13" d="M309.21 362.43 C304.2 359.53 300.75 354.12 299.21 346.75 C297.68 339.38 298.11 330.3 300.46 320.42 C302.82 310.55 307.02 300.23 312.64 290.5 C318.25 280.77 325.09 271.98 332.46 265 C339.84 258.02 347.48 253.11 354.64 250.75 C361.79 248.39 368.2 248.68 373.21 251.57 C378.23 254.47 381.68 259.88 383.22 267.25 C384.75 274.62 384.32 283.7 381.96 293.58 C379.61 303.45 375.41 313.77 369.79 323.5 C364.18 333.23 357.34 342.02 349.96 349 C342.59 355.98 334.94 360.89 327.79 363.25 C320.64 365.61 314.23 365.32 309.21 362.43 Z"/>
+<path class="nofill rose-s" stroke-width="13" d="M195.81 354 C195.81 348.21 198.76 342.52 204.38 337.5 C210 332.48 218.08 328.32 227.81 325.42 C237.54 322.52 248.57 321 259.81 321 C271.04 321 282.08 322.52 291.81 325.42 C301.54 328.32 309.62 332.48 315.23 337.5 C320.85 342.52 323.81 348.21 323.81 354 C323.81 359.79 320.85 365.48 315.23 370.5 C309.62 375.52 301.54 379.68 291.81 382.58 C282.08 385.48 271.04 387 259.81 387 C248.57 387 237.54 385.48 227.81 382.58 C218.08 379.68 210 375.52 204.38 370.5 C198.76 365.48 195.81 359.79 195.81 354 Z"/>
+<path class="nofill amber-s" stroke-width="13" d="M146.4 251.57 C151.42 248.68 157.82 248.39 164.98 250.75 C172.13 253.11 179.78 258.02 187.15 265 C194.52 271.98 201.36 280.77 206.98 290.5 C212.6 300.23 216.79 310.55 219.15 320.42 C221.51 330.3 221.94 339.38 220.4 346.75 C218.87 354.12 215.42 359.53 210.4 362.43 C205.38 365.32 198.98 365.61 191.82 363.25 C184.67 360.89 177.02 355.98 169.65 349 C162.28 342.02 155.44 333.23 149.82 323.5 C144.21 313.77 140.01 303.45 137.65 293.58 C135.29 283.7 134.86 274.62 136.4 267.25 C137.93 259.88 141.38 254.47 146.4 251.57 Z"/>
+<path class="nofill rose-s" stroke-width="13" d="M210.4 157.57 C215.42 160.47 218.87 165.88 220.4 173.25 C221.94 180.62 221.51 189.7 219.15 199.58 C216.79 209.45 212.6 219.77 206.98 229.5 C201.36 239.23 194.52 248.02 187.15 255 C179.78 261.98 172.13 266.89 164.98 269.25 C157.82 271.61 151.42 271.32 146.4 268.43 C141.38 265.53 137.93 260.12 136.4 252.75 C134.86 245.38 135.29 236.3 137.65 226.42 C140.01 216.55 144.21 206.23 149.82 196.5 C155.44 186.77 162.28 177.98 169.65 171 C177.02 164.02 184.67 159.11 191.82 156.75 C198.98 154.39 205.38 154.68 210.4 157.57 Z"/>
+<path class="nofill field-s" stroke-width="18" d="M302.2 141.28 C310.46 145.04 316.7 149.85 320.3 155.22 C323.9 160.6 324.75 166.37 322.75 171.96"/>
+<path class="nofill amber-s" stroke-width="13" d="M300.25 140.42 C306.37 143 311.52 146.14 315.43 149.68 C319.34 153.22 321.94 157.11 323.11 161.14 C324.27 165.17 323.98 169.28 322.24 173.25"/>
+<path class="nofill field-s" stroke-width="18" d="M301.88 204.82 C299.26 196.07 298.05 187.73 298.36 180.42"/>
+<path class="nofill rose-s" stroke-width="13" d="M302.36 206.4 C299.24 196.55 297.89 187.16 298.43 179.12"/>
+<path class="nofill field-s" stroke-width="18" d="M383.82 237.35 C384.69 246.39 383.65 254.19 380.79 260 C377.94 265.81 373.37 269.42 367.53 270.49"/>
+<path class="nofill rose-s" stroke-width="13" d="M383.58 235.23 C384.42 241.83 384.27 247.85 383.16 253.01 C382.05 258.17 379.98 262.37 377.08 265.39 C374.17 268.41 370.46 270.21 366.15 270.7"/>
+<path class="nofill field-s" stroke-width="18" d="M328.63 268.84 C334.9 262.2 341.52 256.99 348 253.6"/>
+<path class="nofill amber-s" stroke-width="13" d="M327.5 270.05 C334.47 262.43 341.93 256.55 349.16 253"/>
+<path class="nofill field-s" stroke-width="18" d="M341.43 356.07 C334.04 361.35 326.76 364.34 320.3 364.78 C313.84 365.21 308.43 363.06 304.58 358.53"/>
+<path class="nofill amber-s" stroke-width="13" d="M343.14 354.81 C337.85 358.83 332.56 361.72 327.54 363.33 C322.51 364.95 317.85 365.26 313.77 364.25 C309.7 363.24 306.29 360.94 303.72 357.44"/>
+<path class="nofill field-s" stroke-width="18" d="M286.56 324.02 C295.45 326.13 303.28 329.26 309.45 333.17"/>
+<path class="nofill rose-s" stroke-width="13" d="M284.95 323.65 C295.04 325.88 303.85 329.4 310.54 333.88"/>
+<path class="nofill field-s" stroke-width="18" d="M217.42 378.72 C209.15 374.96 202.92 370.15 199.32 364.78 C195.71 359.4 194.87 353.63 196.86 348.04"/>
+<path class="nofill rose-s" stroke-width="13" d="M219.37 379.58 C213.24 377 208.09 373.86 204.18 370.32 C200.27 366.78 197.67 362.89 196.51 358.86 C195.34 354.83 195.64 350.72 197.37 346.75"/>
+<path class="nofill field-s" stroke-width="18" d="M217.74 315.18 C220.36 323.93 221.56 332.27 221.26 339.58"/>
+<path class="nofill amber-s" stroke-width="13" d="M217.25 313.6 C220.37 323.45 221.73 332.84 221.19 340.88"/>
+<path class="nofill field-s" stroke-width="18" d="M135.8 282.65 C134.93 273.61 135.97 265.81 138.82 260 C141.68 254.19 146.25 250.58 152.09 249.51"/>
+<path class="nofill amber-s" stroke-width="13" d="M136.03 284.77 C135.2 278.17 135.34 272.15 136.45 266.99 C137.57 261.83 139.63 257.63 142.54 254.61 C145.45 251.59 149.15 249.79 153.46 249.3"/>
+<path class="nofill field-s" stroke-width="18" d="M190.99 251.16 C184.72 257.8 178.09 263.01 171.62 266.4"/>
+<path class="nofill rose-s" stroke-width="13" d="M192.11 249.95 C185.14 257.57 177.68 263.45 170.45 267"/>
+<path class="nofill field-s" stroke-width="18" d="M178.18 163.93 C185.58 158.65 192.86 155.66 199.32 155.22 C205.77 154.79 211.19 156.94 215.04 161.47"/>
+<path class="nofill rose-s" stroke-width="13" d="M176.47 165.19 C181.76 161.17 187.06 158.28 192.08 156.67 C197.1 155.05 201.77 154.74 205.84 155.75 C209.91 156.76 213.32 159.06 215.9 162.56"/>
+<path class="nofill field-s" stroke-width="18" d="M233.06 195.98 C224.17 193.87 216.34 190.74 210.17 186.83"/>
+<path class="nofill amber-s" stroke-width="13" d="M234.67 196.35 C224.58 194.12 215.76 190.6 209.07 186.12"/>
+<circle class="bead" cx="259.81" cy="260" r="38"/>
+<circle class="glint" cx="246.13" cy="245.56" r="8.36"/>
+<path id="wordmark" class="type" d="M151.34 474 L151.34 423.55 L163.38 423.55 L163.38 474 Z M170.37 474 L170.37 440.16 L182.48 440.16 L182.48 474 Z M176.39 436.22 Q173.69 436.22 171.89 434.38 Q170.09 432.55 170.09 429.78 Q170.09 427.08 171.89 425.21 Q173.69 423.35 176.39 423.35 Q179.22 423.35 180.99 425.21 Q182.75 427.08 182.75 429.78 Q182.75 432.55 180.99 434.38 Q179.22 436.22 176.39 436.22 Z M211.4 474 L211.4 454.9 Q211.4 452.55 210.02 451.2 Q208.63 449.85 206.49 449.85 Q205.04 449.85 203.89 450.47 Q202.75 451.09 202.13 452.2 Q201.51 453.31 201.51 454.9 L196.8 452.69 Q196.8 448.6 198.6 445.66 Q200.4 442.72 203.55 441.1 Q206.7 439.47 210.71 439.47 Q214.38 439.47 217.25 441.16 Q220.12 442.86 221.78 445.7 Q223.44 448.53 223.44 452.13 L223.44 474 Z M189.47 474 L189.47 440.16 L201.51 440.16 L201.51 474 Z M251.54 474 L240.88 456.28 L251.47 440.16 L264.69 440.16 L251.54 458.36 L251.88 453.93 L265.38 474 Z M229.81 474 L229.81 423.55 L241.85 423.55 L241.85 474 Z M281.57 474.69 Q276.87 474.69 273.2 472.41 Q269.53 470.12 267.45 466.15 Q265.38 462.17 265.38 457.12 Q265.38 451.99 267.45 447.98 Q269.53 443.97 273.2 441.72 Q276.87 439.47 281.57 439.47 Q284.75 439.47 287.38 440.61 Q290.01 441.75 291.71 443.83 Q293.4 445.9 293.75 448.53 L293.75 465.56 Q293.4 468.26 291.71 470.3 Q290.01 472.34 287.38 473.52 Q284.75 474.69 281.57 474.69 Z M284.13 463.97 Q287.11 463.97 288.94 462.03 Q290.77 460.09 290.77 457.05 Q290.77 455.04 289.94 453.52 Q289.11 451.99 287.63 451.09 Q286.14 450.2 284.2 450.2 Q282.26 450.2 280.78 451.09 Q279.29 451.99 278.42 453.55 Q277.56 455.11 277.56 457.05 Q277.56 459.05 278.39 460.61 Q279.22 462.17 280.74 463.07 Q282.26 463.97 284.13 463.97 Z M290.29 474 L290.29 464.93 L292.02 456.63 L290.29 448.47 L290.29 440.16 L302.12 440.16 L302.12 474 Z M313.82 474 L313.82 426.18 L325.86 426.18 L325.86 474 Z M306.34 450.2 L306.34 440.16 L333.33 440.16 L333.33 450.2 Z M354.09 474.76 Q348.42 474.76 344.06 472.51 Q339.7 470.26 337.21 466.25 Q334.72 462.24 334.72 457.05 Q334.72 451.93 337.14 447.95 Q339.56 443.97 343.75 441.65 Q347.93 439.33 353.19 439.33 Q358.31 439.33 362.29 441.51 Q366.27 443.69 368.52 447.53 Q370.77 451.37 370.77 456.28 Q370.77 457.32 370.67 458.4 Q370.56 459.47 370.22 460.85 L340.39 460.99 L340.39 453.24 L365.44 453.03 L360.04 456.42 Q359.97 453.59 359.21 451.75 Q358.45 449.92 357 448.95 Q355.55 447.98 353.33 447.98 Q351.05 447.98 349.39 449.09 Q347.73 450.2 346.83 452.2 Q345.93 454.21 345.93 457.05 Q345.93 459.95 346.9 461.99 Q347.86 464.04 349.66 465.07 Q351.46 466.11 354.09 466.11 Q356.58 466.11 358.49 465.28 Q360.39 464.45 361.91 462.72 L368.21 469.02 Q365.72 471.85 362.15 473.31 Q358.59 474.76 354.09 474.76 Z"/>
+</g>
 </svg>
